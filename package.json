@@ -1,0 +1,21 @@
+{
+  "name": "ferro",
+  "displayName": "Ferro",
+  "description": "",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ferro",
+        "uiTheme": "vs",
+        "path": "./themes/Ferro-color-theme.json"
+      }
+    ]
+  }
+}
